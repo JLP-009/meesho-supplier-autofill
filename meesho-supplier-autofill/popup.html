@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seller Autofill Pro</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-main">
+          <div class="logo-area">
+            <img src="icons/icon48.png" alt="Seller Autofill Logo" class="logo-img" />
+            <div class="title-area">
+              <h1>SELLER AUTOFILL</h1>
+              <span id="tierBadge" class="badge pro">UNLIMITED</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN APP DASHBOARD -->
+      <div id="app-section">
+        <div class="card">
+          <label for="profileSelect">Active Profile</label>
+          <select id="profileSelect">
+            <option value="" disabled selected>-- Select Profile --</option>
+          </select>
+
+          <div class="profile-grid">
+            <button id="btnNewProfile" class="btn-premium btn-ghost">+ NEW</button>
+            <button id="btnEditProfile" class="btn-premium btn-ghost">EDIT</button>
+            <button id="btnDeleteProfile" class="btn-premium btn-danger-ghost">DELETE</button>
+          </div>
+        </div>
+
+        <div class="main-actions">
+          <button id="btnCapture" class="btn-premium btn-primary btn-huge">
+            <span>🎯</span> START TRAINING
+          </button>
+          <button id="btnSmartScan" class="btn-premium btn-primary btn-huge" style="background: linear-gradient(135deg, #a855f7, #7c3aed);">
+            <span>✨</span> ONE-CLICK SMART SCAN
+          </button>
+          <button id="btnAutofill" class="btn-premium btn-success btn-huge">
+            <span>⚡</span> RUN AUTOFILL
+          </button>
+        </div>
+
+        <div class="card" style="margin-top: 16px; padding: 12px;">
+          <div class="profile-grid">
+            <button id="btnExport" class="btn-premium btn-ghost" style="grid-column: span 1;">📥 EXPORT</button>
+            <button id="btnImport" class="btn-premium btn-ghost" style="grid-column: span 1;">📤 IMPORT</button>
+          </div>
+          <input type="file" id="importFile" accept=".json" style="display: none" />
+        </div>
+      </div>
+
+      <div id="statusMessage" class="status-toast"></div>
+
+      <footer>
+        &copy; 2026 Seller Autofill Elite Automation
+      </footer>
+    </div>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
